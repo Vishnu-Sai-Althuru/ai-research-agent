@@ -1,0 +1,10 @@
+{
+  "requests": 2,
+  "failures": 0,
+  "rewrite_query_calls": 2,
+  "web_search_calls": 2,
+  "filter_calls": 2,
+  "summarize_calls": 2,
+  "store_memory_calls": 2,
+  "rag_retrieve_calls": 2
+}

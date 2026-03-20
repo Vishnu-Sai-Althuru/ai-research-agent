@@ -1,0 +1,14 @@
+# Core (always needed)
+requests>=2.31.0
+
+# Web search (optional — falls back to offline mock if missing)
+duckduckgo-search>=6.1.0
+
+# Vector store (optional — replaced by built-in TF-IDF if missing)
+# chromadb>=0.5.0
+
+# Observability Dashboard
+streamlit>=1.35.0
+
+# Real LLM (optional — falls back to MockLLMClient if Ollama not running)
+# ollama   # run: ollama pull llama3
